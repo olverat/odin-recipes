@@ -8,52 +8,53 @@
 
 :root {
     /* Global color variables */
-    --primary-color: #F8F7F3;
+    --primary-color: #fafafa;
 }
 
 body {
-    /* font-family: 'Nunito', sans-serif; */
-    font-family: 'Lora', sans-serif;
+    font-family: 'Inter', sans-serif;
     background-color: var(--primary-color);
-    text-align: center;
+}
+
+h1 {
+    font-size: 40pt;
 }
 
 div.card {
-    /* border: solid 2px green; */
-    display: inline-block;
-    margin-right: 25px;
-    margin-top: 50px;
     background-color: white;
     width: 300px;
-    height: 400px;
+    height: 300px;
     overflow: hidden;
     border-radius: 32px;
     text-align: left;
     box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin: 0 1em 0;
 }
 
 div.image-container {
-    /* border: solid 2px blue; */
     width: 100%;
-    height: 50%; /* Image takes up half of container's height */
+    height: 50%;
+    /* Image takes up half of container's height */
 }
 
 div.content-container {
-    padding: 32px 32px 10px 32px; /* top | right | bottom | left */
-    /* border: solid 2px red; */
+    padding: 32px 32px 10px 32px;
 }
 
 img.food {
     /* display: block; */
     width: 100%;
-    height: 100%; /* Image takes up full height of image container */
-    object-fit: cover; /* Ensure image covers the container */
+    height: 100%;
+    /* Image takes up full height of image container */
+    object-fit: cover;
+    /* Ensure image covers the container */
 }
 
 h3.card-label {
     margin: 0;
-    font-weight: 600;
-    margin-bottom: 70px;
+    font-weight: 700;
+    margin-bottom: 25px;
+    font-family: 'Inter';
 }
 
 button {
@@ -62,6 +63,7 @@ button {
     padding: 10px 20px;
     font-size: 12px;
     font-family: 'Inter', sans-serif;
+    font-weight: 800;
     color: #59871f;
     background-color: #f0f5c4;
     letter-spacing: 2px;
@@ -82,11 +84,17 @@ p.cook-time-label {
     padding: 10px 0px 10px 10px;
 }
 
-a:link, a:visited {
+a:link,
+a:visited {
     color: black;
     text-decoration: none;
 }
 
-a:hover {
-    text-decoration: none;
+.cards-container {
+    display: flex;
+
+    /* Uncomment if you prefer the content centered */
+    /* max-width: fit-content;
+    margin-left: auto;
+    margin-right: auto; */
 }
